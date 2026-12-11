@@ -1,0 +1,5 @@
+
+services:
+  javascript-app:
+    build: .
+    container_name: hola-javascript
